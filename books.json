@@ -786,7 +786,7 @@
       "author": "조춘숙 목사",
       "publisher": "물줄기교회 출판부",
       "edition": "제1판",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "releaseDate": "2026-12",
       "description": "물줄기교회 조춘숙 목사의 유다서 강해 설교집 (제20권).",
       "tags": [
@@ -795,18 +795,26 @@
         "유다서",
         "강해"
       ],
-      "tag": "20-v1.0.0",
+      "tag": "20-v1.0.1",
       "downloads": {
-        "epub": "https://github.com/watercourse-church/watercourse-ebook-releases/releases/download/20-v1.0.0/20-jude-v1.0.0.epub",
-        "pdf": "https://github.com/watercourse-church/watercourse-ebook-releases/releases/download/20-v1.0.0/20-jude-v1.0.0.pdf"
+        "epub": "https://github.com/watercourse-church/watercourse-ebook-releases/releases/download/20-v1.0.1/20-jude-v1.0.1.epub",
+        "pdf": "https://github.com/watercourse-church/watercourse-ebook-releases/releases/download/20-v1.0.1/20-jude-v1.0.1.pdf"
       },
       "editions": [
         {
           "lang": "ko",
           "title": "성도에게 단번에 주신 믿음의 도를 위하여",
           "downloads": {
-            "epub": "https://github.com/watercourse-church/watercourse-ebook-releases/releases/download/20-v1.0.0/20-jude-v1.0.0.epub",
-            "pdf": "https://github.com/watercourse-church/watercourse-ebook-releases/releases/download/20-v1.0.0/20-jude-v1.0.0.pdf"
+            "epub": "https://github.com/watercourse-church/watercourse-ebook-releases/releases/download/20-v1.0.1/20-jude-v1.0.1.epub",
+            "pdf": "https://github.com/watercourse-church/watercourse-ebook-releases/releases/download/20-v1.0.1/20-jude-v1.0.1.pdf"
+          }
+        },
+        {
+          "lang": "en",
+          "title": "For the Faith Once for All Delivered to the Saints",
+          "downloads": {
+            "epub": "https://github.com/watercourse-church/watercourse-ebook-releases/releases/download/20-v1.0.1/20-jude-en-v1.0.1.epub",
+            "pdf": "https://github.com/watercourse-church/watercourse-ebook-releases/releases/download/20-v1.0.1/20-jude-en-v1.0.1.pdf"
           }
         }
       ]
